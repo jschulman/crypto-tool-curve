@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Crypto Tool Curve",
-    "last_updated": "2026-12-21",
-    "as_of_date": "2026-12-21",
-    "export_generated_at": "2026-12-21T09:30:02.148Z",
+    "last_updated": "2026-12-22",
+    "as_of_date": "2026-12-22",
+    "export_generated_at": "2026-12-22T09:30:02.180Z",
     "version": "2.0",
     "methodology_version": "finance-demand-v2",
     "next_update": "daily at 03:00 America/Chicago"
@@ -2082,6 +2082,15 @@
     },
     {
       "date": "2026-12-21",
+      "total_finance_jds": 166,
+      "with_any_tool": 3,
+      "pct": 0.0181,
+      "matching_companies": 3,
+      "status": "measured",
+      "methodology_version": "finance-demand-v2"
+    },
+    {
+      "date": "2026-12-22",
       "total_finance_jds": 166,
       "with_any_tool": 3,
       "pct": 0.0181,
