@@ -1,30 +1,30 @@
 {
   "metadata": {
     "source": "Crypto Tool Curve",
-    "last_updated": "2026-12-26",
-    "as_of_date": "2026-12-26",
-    "export_generated_at": "2026-12-26T09:30:01.474Z",
+    "last_updated": "2026-12-27",
+    "as_of_date": "2026-12-27",
+    "export_generated_at": "2026-12-27T09:30:02.287Z",
     "version": "2.0",
     "methodology_version": "finance-demand-v2",
     "next_update": "daily at 03:00 America/Chicago"
   },
   "sample": {
-    "n_jds": 163,
-    "n_companies": 52,
+    "n_jds": 161,
+    "n_companies": 53,
     "window_days": 90,
     "cohort": "crypto-baseline-v1"
   },
   "headline": {
-    "value": 0.0184,
+    "value": 0.0186,
     "label": "Share of crypto-native finance JDs active in the last 90 days naming a specialist accounting tool",
-    "n_total": 163,
+    "n_total": 161,
     "n_with_tool": 3
   },
   "contrast": {
-    "value": 0.2699,
+    "value": 0.2671,
     "label": "Share of the same finance JDs naming a generic ERP",
-    "n_total": 163,
-    "n_with_tool": 44,
+    "n_total": 161,
+    "n_with_tool": 43,
     "narrative": "Specialist tools and ERPs can coexist. Job-description mentions measure hiring demand, not installed software or spreadsheet dependence."
   },
   "breadth": {
@@ -35,25 +35,25 @@
     {
       "tool": "bitwave",
       "n": 2,
-      "pct": 0.0123,
+      "pct": 0.0124,
       "n_companies": 2
     },
     {
       "tool": "cryptio",
       "n": 2,
-      "pct": 0.0123,
+      "pct": 0.0124,
       "n_companies": 2
     },
     {
       "tool": "lukka",
       "n": 1,
-      "pct": 0.0061,
+      "pct": 0.0062,
       "n_companies": 1
     },
     {
       "tool": "taxbit",
       "n": 1,
-      "pct": 0.0061,
+      "pct": 0.0062,
       "n_companies": 1
     },
     {
@@ -78,45 +78,45 @@
   "by_generic_erp": [
     {
       "tool": "netsuite",
-      "n": 34,
-      "pct": 0.2086,
+      "n": 33,
+      "pct": 0.205,
       "n_companies": 22
     },
     {
       "tool": "quickbooks",
       "n": 10,
-      "pct": 0.0613,
+      "pct": 0.0621,
       "n_companies": 7
     },
     {
       "tool": "oracle-fusion",
       "n": 3,
-      "pct": 0.0184,
+      "pct": 0.0186,
       "n_companies": 3
     },
     {
       "tool": "xero",
       "n": 2,
-      "pct": 0.0123,
+      "pct": 0.0124,
       "n_companies": 2
-    },
-    {
-      "tool": "sap",
-      "n": 1,
-      "pct": 0.0061,
-      "n_companies": 1
-    },
-    {
-      "tool": "workday",
-      "n": 1,
-      "pct": 0.0061,
-      "n_companies": 1
     },
     {
       "tool": "microsoft-dynamics",
       "n": 1,
-      "pct": 0.0061,
+      "pct": 0.0062,
       "n_companies": 1
+    },
+    {
+      "tool": "sap",
+      "n": 0,
+      "pct": 0,
+      "n_companies": 0
+    },
+    {
+      "tool": "workday",
+      "n": 0,
+      "pct": 0,
+      "n_companies": 0
     },
     {
       "tool": "sage-intacct",
@@ -129,25 +129,25 @@
     {
       "requirement": "controls",
       "n": 26,
-      "pct": 0.1595,
+      "pct": 0.1615,
       "n_companies": 10
     },
     {
       "requirement": "custody",
       "n": 18,
-      "pct": 0.1104,
+      "pct": 0.1118,
       "n_companies": 12
     },
     {
       "requirement": "reconciliation",
       "n": 16,
-      "pct": 0.0982,
+      "pct": 0.0994,
       "n_companies": 15
     },
     {
       "requirement": "integration",
       "n": 7,
-      "pct": 0.0429,
+      "pct": 0.0435,
       "n_companies": 6
     },
     {
@@ -2130,6 +2130,15 @@
       "total_finance_jds": 163,
       "with_any_tool": 3,
       "pct": 0.0184,
+      "matching_companies": 3,
+      "status": "measured",
+      "methodology_version": "finance-demand-v2"
+    },
+    {
+      "date": "2026-12-27",
+      "total_finance_jds": 161,
+      "with_any_tool": 3,
+      "pct": 0.0186,
       "matching_companies": 3,
       "status": "measured",
       "methodology_version": "finance-demand-v2"
